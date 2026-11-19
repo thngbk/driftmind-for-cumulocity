@@ -68,7 +68,7 @@ tenants. Sections 4 to 8 survive.
 
 ### 8. Law
 
-This licence is governed by the laws of [JURISDICTION OF THINGBOOK
-TECHNOLOGIES LTD], and its courts have exclusive jurisdiction.
+This licence is governed by the laws of Ireland, and the courts of Ireland
+have exclusive jurisdiction.
 
-Contact: [legal contact of Thingbook Technologies Ltd].
+Contact: info@thingbook.io.
