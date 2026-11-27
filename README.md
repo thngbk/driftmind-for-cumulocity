@@ -152,6 +152,24 @@ Nothing is stored and no model is created. The readings sent are charged to
 your DriftMind account at the data-feed rate, which is why the action needs
 the permission to change the inventory, like generating a forecaster.
 
+**3D view**, on a device that reports three or more variables, draws the
+device's latest readings (up to 2000, fewer if you ask for fewer) as a cloud
+of points, one per reading, that turns by itself and follows the mouse. The
+axes are three variables of your choice, each smoothed over ten readings;
+with four or more variables, every variable at once can be projected to
+three dimensions by Sine Landmark Reduction, the projection of CSV X-Ray on
+thingbook.io. The colour of a point is DriftMind's verdict: a reading that
+falls inside an anomaly event of the device takes the severity of its alarm,
+the rest stay grey. Pointing at a reading shows its instant, its values and
+how isolated it sits from its neighbours. The readings and the alarms come
+from the tenant, and each event is placed on the readings it was recorded
+on, by the values in its evidence in DriftMind, read through the
+microservice. When DriftMind no longer holds an event's evidence (it keeps
+it for a few days), only the alarm's latest event is placed, by DriftMind's
+model clock, which can drift from the tenant's clock. Nothing is sent to
+DriftMind, nothing is stored, and no permission beyond reading the tenant
+is needed. **Full screen** fills the screen with the cube and its legend.
+
 ## Anomaly alarms
 
 When DriftMind detects an anomaly on a model, the device gets one alarm of
@@ -259,8 +277,9 @@ This release contains the application shell, the Connection page, the
 Devices section with models on devices, the flow of measurements to the
 models, the anomaly alarms with DriftMind's explanation and evidence, the
 Echo patterns section with patterns cut from anomalies or registered from
-CSV, the Echo alarms, the Alarms section, and the Forecast and What-if
-forecast dialogs. Everything in a release is listed in its notes.
+CSV, the Echo alarms, the Alarms section, the Forecast and What-if
+forecast dialogs, and the 3D view. Everything in a release is listed in its
+notes.
 
 ## Support
 

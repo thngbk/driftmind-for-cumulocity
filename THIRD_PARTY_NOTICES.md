@@ -12,6 +12,8 @@ The main components are:
 | Angular | application | MIT |
 | ngx-bootstrap | application | MIT |
 | RxJS | application | Apache License 2.0 |
+| Apache ECharts (`echarts`) with ZRender | application, the 3D view | Apache License 2.0 (ECharts), BSD 3-Clause (ZRender) |
+| ECharts GL (`echarts-gl`) with ClayGL | application, the 3D view | BSD 3-Clause (ECharts GL), BSD 2-Clause (ClayGL) |
 | Cumulocity Microservice SDK for Java (`com.nsn.cumulocity.clients-java`) | microservice | MIT |
 | Spring Boot and Spring Framework, Spring Security | microservice | Apache License 2.0 |
 | Jackson | microservice | Apache License 2.0 |
