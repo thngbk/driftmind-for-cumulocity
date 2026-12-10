@@ -8,7 +8,7 @@ that nothing has to be clicked together in the Administration application,
 and running it again brings an installed tenant up to date.
 
     python3 deploy.py                       # install or update both packages found next to the script
-    python3 deploy.py --app driftmind.zip --microservice driftmind-cumulocity-1.1.0.zip
+    python3 deploy.py --app driftmind.zip --microservice driftmind-cumulocity-1.1.1.zip
     python3 deploy.py --only application    # or --only microservice
     python3 deploy.py --dry-run             # say what would be done, change nothing
     python3 deploy.py --uninstall           # remove both packages and the stored DriftMind settings
